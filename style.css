@@ -1,0 +1,338 @@
+
+/* Basic website settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #1e293b;
+}
+
+nav h2 {
+    color: #38bdf8;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Home Section */
+
+#home {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#home h1 {
+    font-size: 45px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+
+#home a {
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#home a:hover {
+    background-color: white;
+}
+
+/* About Section */
+
+#about {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #1e293b;
+}
+
+#about h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+#about p {
+    font-size: 17px;
+    margin-bottom: 15px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Skills Section */
+
+#skills {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+#skills h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skill {
+    background-color: #1e293b;
+    padding: 30px;
+    width: 200px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.skill:hover {
+    transform: translateY(-8px);
+}
+
+/* Projects Section */
+
+#projects {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #1e293b;
+}
+
+#projects h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #0f172a;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Resume Section */
+
+#resume {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+#resume h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#resume p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+#resume a {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#resume a:hover {
+    background-color: white;
+}
+
+/* Contact Section */
+
+#contact {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: #1e293b;
+}
+
+#contact h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+#contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+
+#contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact-form button {
+    padding: 14px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: white;
+}
+
+/* Footer */
+
+footer {
+    background-color: #020617;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home h2 {
+        font-size: 22px;
+    }
+
+    .skills-container,
+    .projects-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill,
+    .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #resume,
+    #contact {
+        padding: 50px 6%;
+    }
+}
